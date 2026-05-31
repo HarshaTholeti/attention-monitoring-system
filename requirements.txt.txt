@@ -1,0 +1,6 @@
+Flask
+opencv-python-headless
+mediapipe
+numpy
+waitress
+pyngrok
